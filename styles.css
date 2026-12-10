@@ -33,7 +33,7 @@ input:focus{outline:2px solid var(--g2)}
 .note{font-size:12px;color:var(--mut);margin:10px 0 0}
 #cfg{display:none}#cfg.open{display:block}
 #alert{display:none;margin-top:14px;background:#fdecec;border:1px solid #f3b4b4;color:#7a1d1d;border-radius:16px;padding:12px 14px}
-#alert.show{display:block}#alert b{display:block}
+#alert,#alert.show{display:none!important}#alert b{display:block}
 .view{display:none}.view.on{display:block}
 .mut{color:var(--mut)}.ok{color:var(--g2)}.bad{color:var(--bad)}
 .stale{opacity:.5}
